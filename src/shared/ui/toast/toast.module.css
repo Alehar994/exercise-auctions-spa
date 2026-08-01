@@ -1,0 +1,61 @@
+.container {
+
+  position:fixed;
+
+  right:20px;
+
+  bottom:20px;
+
+  display:flex;
+
+  flex-direction:column;
+
+  gap:10px;
+
+  z-index:1000;
+
+}
+
+
+
+.toast {
+
+  min-width:260px;
+
+  padding:14px 18px;
+
+  border-radius:8px;
+
+  background:#111;
+
+  color:#fff;
+
+  cursor:pointer;
+
+  font-size:14px;
+
+}
+
+
+
+.success {
+
+  border-left:4px solid #ffd400;
+
+}
+
+
+
+.error {
+
+  border-left:4px solid #ff4444;
+
+}
+
+
+
+.info {
+
+  border-left:4px solid #fff;
+
+}

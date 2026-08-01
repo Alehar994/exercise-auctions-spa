@@ -1,0 +1,171 @@
+.page {
+  min-height: 100vh;
+
+  padding: 24px;
+
+  background: var(--bg);
+
+  color: var(--text);
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+
+  padding: 20px 0;
+
+  border-bottom: 1px solid #333;
+}
+
+
+.section:last-child {
+  border-bottom: none;
+}
+
+.subtitle {
+  margin: 0 0 8px;
+
+  font-size: 18px;
+  font-weight: 700;
+
+  color: #ffffff;
+}
+
+.routeCard {
+  display: flex;
+  flex-direction: column;
+
+  gap: 8px;
+
+  padding: 16px;
+
+  background: #111;
+
+  border: 1px solid #2b2b2b;
+
+  border-radius: 10px;
+}
+
+.back {
+  margin-bottom: 24px;
+
+  background: transparent;
+
+  color: var(--text);
+
+  border: 1px solid var(--border);
+
+  padding: 10px 18px;
+
+  border-radius: 8px;
+}
+
+
+.back:hover {
+  border-color: var(--accent);
+
+  color: var(--accent);
+}
+
+
+.title {
+  font-size: 32px;
+
+  margin-bottom: 24px;
+}
+
+
+.card {
+
+  background:
+    var(--surface);
+
+  border:
+    1px solid var(--border);
+
+  border-radius: 12px;
+
+  padding: 24px;
+
+  display:flex;
+
+  flex-direction:column;
+
+  gap:16px;
+
+}
+
+
+.row {
+
+  display:flex;
+
+  justify-content:space-between;
+
+  gap:20px;
+
+}
+
+
+.label {
+
+  color:
+    var(--text-muted);
+
+}
+
+
+.value {
+
+  font-weight:700;
+
+}
+
+
+.price {
+
+  font-size:28px;
+
+  font-weight:800;
+
+  color:
+    var(--accent);
+
+}
+
+
+.actions {
+
+  display:flex;
+
+  gap:12px;
+
+  margin-top:20px;
+
+}
+
+
+.button {
+
+  background:
+    var(--accent);
+
+  color:#000;
+
+  padding:12px 24px;
+
+  border-radius:8px;
+
+  text-decoration:none;
+
+  font-weight:700;
+}
+
+
+.button:hover {
+
+  background:
+    var(--accent-hover);
+
+}

@@ -1,0 +1,82 @@
+:root {
+
+  --bg:
+    #0b0b0b;
+
+  --surface:
+    #151515;
+
+  --surface-hover:
+    #1d1d1d;
+
+  --text:
+    #ffffff;
+
+  --text-muted:
+    #9a9a9a;
+
+  --border:
+    #2a2a2a;
+
+  --accent:
+    #ffcc00;
+
+  --accent-hover:
+    #faae15;
+
+
+  font-family:
+    Inter,
+    system-ui,
+    sans-serif;
+
+
+  color:
+    var(--text);
+
+  background:
+    var(--bg);
+
+}
+
+
+* {
+  box-sizing:border-box;
+}
+
+
+body {
+
+  margin:0;
+
+  background:
+    var(--bg);
+
+  color:
+    var(--text);
+
+}
+
+
+button,
+input,
+select {
+
+  font:
+    inherit;
+
+}
+
+
+button {
+
+  cursor:pointer;
+
+}
+
+
+#root {
+
+  min-height:100vh;
+
+}
